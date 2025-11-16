@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKC | Home</title>
+    <link rel="icon" type="image/png" href="https://i.ibb.co/Y7rPS14s/sdalogo-Photoroom.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://fonts.cdnfonts.com/css/gilam" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">Seventh-day Adventist Church<br><span class="logo-conference">SOUTH KENYA CONFERENCE</span></span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="pages/about.html" class="dropdown-toggle">About Us <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/leadership.html">Leadership</a></li>
+                        <li><a href="pages/beliefs.html">Beliefs</a></li>
+                        <li><a href="pages/ministries.html">Departments</a></li>
+                        <li><a href="pages/churches.html">Churches</a></li>
+                    </ul>
+                </li>
+                <li><a href="pages/events.html">Events</a></li>
+                <li><a href="pages/resources.html">Resources</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+                <li><a href="pages/donate.html" class="btn-donate">Giving</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="layout-container">
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Hero Section -->
+            <section class="hero-carousel">
+                <div class="carousel">
+                    <div class="carousel-inner">
+                        <!-- Carousel items will be dynamically inserted here -->
+                    </div>
+                    <button class="carousel-control prev" aria-label="Previous slide">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-control next" aria-label="Next slide">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="carousel-indicators">
+                        <!-- Indicators will be dynamically inserted here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Daily Verse Section -->
+            <section class="daily-verse fade-in">
+                <div class="container">
+                    <div class="verse-container">
+                        <h2>Today's Bible Verse</h2>
+                        <div class="verse-content">
+                            <p class="verse-text"></p>
+                            <p class="verse-reference"></p>
+                        </div>
+                        <div class="verse-actions">
+                            <button class="verse-btn copy-btn" title="Copy verse">
+                                <i class="fas fa-copy"></i>
+                                <span class="btn-text">Copy</span>
+                            </button>
+                            <button class="verse-btn share-btn" title="Share verse">
+                                <i class="fas fa-share-alt"></i>
+                                <span class="btn-text">Share</span>
+                            </button>
+                            <button class="verse-btn download-btn" title="Download verse">
+                                <i class="fas fa-download"></i>
+                                <span class="btn-text">Download</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="quote-container">
+                        <h2>Today's EGW Quote</h2>
+                        <div class="quote-content">
+                            <p class="quote-text">The life of Christ was a life of humble simplicity, yet how infinitely exalted was his mission. Christ is our example in all things.</p>
+                            <p class="quote-source">Ellen G. White, Steps to Christ</p>
+                        </div>
+                        <div class="quote-actions">
+                            <button class="quote-btn copy-btn" title="Copy quote">
+                                <i class="fas fa-copy"></i>
+                                <span class="btn-text">Copy</span>
+                            </button>
+                            <button class="quote-btn share-btn" title="Share quote">
+                                <i class="fas fa-share-alt"></i>
+                                <span class="btn-text">Share</span>
+                            </button>
+                            <button class="quote-btn download-btn" title="Download quote">
+                                <i class="fas fa-download"></i>
+                                <span class="btn-text">Download</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Section -->
+            <section class="featured">
+                <div class="container">
+                    <div class="featured-grid">
+                        <div class="featured-item fade-in">
+                            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800" alt="Featured Event">
+                            <h3>Upcoming Events</h3>
+                            <p>Join us for our next community gathering</p>
+                            <a href="pages/events.html" class="btn">View Events</a>
+                        </div>
+                        <div class="featured-item slide-in-left">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800" alt="Ministries">
+                            <h3>Our Departments</h3>
+                            <p>Discover how we serve our community</p>
+                            <a href="pages/ministries.html" class="btn">Explore Departments</a>
+                        </div>
+                        <div class="featured-item slide-in-right">
+                            <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=800" alt="Resources">
+                            <h3>Resources</h3>
+                            <p>Access spiritual and educational materials</p>
+                            <a href="pages/resources.html" class="btn">View Resources</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- News Section -->
+            <section class="news-section">
+                <div class="container">
+                    <h2 class="section-title">Recent News & Events</h2>
+                    <div class="news-grid scale-in"></div>
+                    <div class="news-navigation">
+                        <button id="news-prev" class="nav-btn" disabled>
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button id="news-next" class="nav-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- News Popup -->
+            <div class="news-popup">
+                <div class="news-popup-content">
+                    <button class="news-popup-close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <div class="news-popup-image-container">
+                        <img class="news-popup-image" src="" alt="">
+                    </div>
+                    <div class="news-popup-details">
+                        <div class="news-popup-header">
+                            <span class="news-popup-date"></span>
+                            <span class="news-popup-category"></span>
+                        </div>
+                        <h3 class="news-popup-title"></h3>
+                        <div class="news-popup-description"></div>
+                        <div class="news-popup-highlights">
+                            <h4>Event Highlights</h4>
+                            <ul class="highlights-list"></ul>
+                        </div>
+                        <div class="news-popup-event-details">
+                            <h4>Event Details</h4>
+                            <div class="event-detail">
+                                <i class="far fa-calendar"></i>
+                                <span class="event-date-text"></span>
+                            </div>
+                            <div class="event-detail">
+                                <i class="far fa-clock"></i>
+                                <span class="event-time-text"></span>
+                            </div>
+                            <div class="event-detail">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span class="event-location-text"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <section class="quick-links">
+                <div class="container">
+                    <div class="quick-links-grid">
+                        <a href="pages/churches.html" class="quick-link-item slide-in-left">
+                            <i class="fas fa-church"></i>
+                            <span>Find a Church</span>
+                        </a>
+                        <a href="pages/events.html" class="quick-link-item scale-in">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Events Calendar</span>
+                        </a>
+                        <a href="pages/resources.html" class="quick-link-item scale-in">
+                            <i class="fas fa-book"></i>
+                            <span>Book Downloads</span>
+                        </a>
+                        <a href="pages/donate.html" class="quick-link-item slide-in-right">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <span>Support The Mission</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer>
+                <hr class="footer-divider">
+                <div class="container">
+                    <div class="footer-grid">
+                        <div class="footer-info">
+                            <p class="logo-text">Seventh-day Adventist Church</p>
+                            <h3>South Kenya Conference</h3>
+                            <p>P.O. Box 22-40200, Kisii, Kenya</p>
+                            <p>Telephone: +254 (27) 410-168</p>
+                            <p>Email: sdaskc@gmail.com</p>
+                        </div>
+                        <div class="footer-links">
+                            <h3>Quick Links</h3>
+                            <ul>
+                                <li><a class="site-link" href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                                <li><a class="site-link" href="pages/about.html"><i class="fas fa-angle-right"></i> About Us</a></li>
+                                <li><a class="site-link" href="pages/leadership.html"><i class="fas fa-angle-right"></i> Leadership</a></li>
+                                <li><a class="site-link" href="pages/beliefs.html"><i class="fas fa-angle-right"></i> Beliefs</a></li>
+                                <li><a class="site-link" href="pages/ministries.html"><i class="fas fa-angle-right"></i> Departments</a></li>
+                                <li><a class="site-link" href="pages/churches.html"><i class="fas fa-angle-right"></i> Churches</a></li>
+                                <li><a class="site-link" href="pages/events.html"><i class="fas fa-angle-right"></i> Events</a></li>
+                                <li><a class="site-link" href="pages/resources.html"><i class="fas fa-angle-right"></i> Resources</a></li>
+                                <li><a class="site-link" href="pages/contact.html"><i class="fas fa-angle-right"></i> Contact</a></li>
+                                <li><a class="site-link" href="pages/donate.html"><i class="fas fa-angle-right"></i> Giving</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-social">
+                            <h3>Connect With Us</h3>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p>&copy; <span id="current-year"></span> South Kenya Conference of the Seventh-Day Adventist&reg; Church. All rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Side Section -->
+        <div class="side-section">
+            <div class="logo">
+                <img src="https://i.ibb.co/RkZ1g2wv/sda-logo.png" alt="South Kenya Conference SDA Logo">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/recent-news.js"></script>
+    <script src="js/quotes.js"></script>
+    <script src="js/download-utils.js"></script>
+</body>
+</html>
